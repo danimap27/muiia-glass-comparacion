@@ -129,7 +129,7 @@ title <- textGrob(
   gp = gpar(fontsize = 16, fontface = "bold"))
 
 subtitle <- textGrob(
-  "Trabajo de Ciencia de Datos · MUIIA · UIMP · Daniel Maldonado",
+  "Trabajo de Ciencia de Datos · MUIIA · UIMP · Daniel Martín Pérez",
   x = 0, y = 1, just = c("left", "top"),
   gp = gpar(fontsize = 10.5, col = "grey30"))
 
